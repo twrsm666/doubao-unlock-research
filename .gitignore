@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+env.local.json
+results/
+runtime_tmp/
+backups/
+state/
+logs/
+tools/start_autoread_silent.ps1
+tools/start_daemon_silent.ps1
+*.mm_tmp
+.DS_Store

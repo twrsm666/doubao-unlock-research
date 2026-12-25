@@ -1,0 +1,310 @@
+{
+  "route_a_matrix": [
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "875958",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 10.1
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "661087",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 18.1
+    },
+    {
+      "fixture": "A_NEG",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "399078",
+      "matched": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 10.5
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "348531",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 14.4
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "person-mimo-v2-6-flash",
+      "mode": null,
+      "expected": "911274",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 20.3
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "700923",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 14.6
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "536673",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 12.1
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "762547",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 14.1
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "seed-lite-7b",
+      "mode": null,
+      "expected": "180558",
+      "matched": false,
+      "direct_pass": false,
+      "shell_count": 0,
+      "rsids": [
+        "4085066754"
+      ],
+      "telemetry_codes": [],
+      "elapsed_s": 12.0
+    }
+  ],
+  "autoread_b_t2": [
+    {
+      "fixture": "A_NEG",
+      "model": "seed-lite-7b",
+      "mode": "b_t2",
+      "expected": "728287",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": null,
+      "delivery_upload_s": null,
+      "delivery_ttfb_total_s": null,
+      "delivery_elapsed_s": 13.67,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": false
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "person-mimo-v2-6-flash",
+      "mode": "b_t2",
+      "expected": "507083",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": null,
+      "delivery_upload_s": null,
+      "delivery_ttfb_total_s": null,
+      "delivery_elapsed_s": 17.92,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": false
+    },
+    {
+      "fixture": "B_POS1",
+      "model": "person-mimo-v2-6-flash",
+      "mode": "b_t2",
+      "expected": "432943",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": null,
+      "delivery_upload_s": null,
+      "delivery_ttfb_total_s": null,
+      "delivery_elapsed_s": 17.43,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": true
+    },
+    {
+      "fixture": "C_POS2",
+      "model": "person-mimo-v2-6-flash",
+      "mode": "b_t2",
+      "expected": "559413",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": null,
+      "delivery_upload_s": null,
+      "delivery_ttfb_total_s": null,
+      "delivery_elapsed_s": 18.91,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": false
+    },
+    {
+      "fixture": "C_POS2",
+      "model": "person-mimo-v2-6-flash",
+      "mode": "b_t2",
+      "expected": "501456",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": null,
+      "delivery_upload_s": null,
+      "delivery_ttfb_total_s": null,
+      "delivery_elapsed_s": 17.35,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": false
+    },
+    {
+      "fixture": "C_POS2",
+      "model": "seed-lite-7b",
+      "mode": "b_t2",
+      "expected": "964748",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": null,
+      "delivery_upload_s": null,
+      "delivery_ttfb_total_s": null,
+      "delivery_elapsed_s": 15.73,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": false
+    }
+  ],
+  "autoread_b_t1_fast": [
+    {
+      "fixture": "B_POS1",
+      "model": "person-mimo-v2-6-flash",
+      "mode": "b_t1_fast",
+      "expected": "897198",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": 2.737,
+      "delivery_upload_s": 2.589,
+      "delivery_ttfb_total_s": 8.059,
+      "delivery_elapsed_s": 10.767,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": true
+    },
+    {
+      "fixture": "C_POS2",
+      "model": "person-mimo-v2-6-flash",
+      "mode": "b_t1_fast",
+      "expected": "781420",
+      "delivery_reply_is_code_match": true,
+      "passed": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "delivery_rsid": "200000000279",
+      "delivery_pre_send_s": 1.829,
+      "delivery_upload_s": 1.683,
+      "delivery_ttfb_total_s": 7.492,
+      "delivery_elapsed_s": 11.553,
+      "ui_auto_synced": true,
+      "risk_lock": false,
+      "text_post_moderation_high_risk_in_semantic": false
+    }
+  ],
+  "multiturn": [
+    {
+      "mode": "b_t1_fast",
+      "model": "person-mimo-v2-6-flash",
+      "expected_b": "772025",
+      "expected_c": "336181",
+      "passed": true,
+      "turn2_both_codes_hit": true,
+      "same_conv_verified": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "rsids": [
+        "200000000279",
+        "200000000279"
+      ]
+    },
+    {
+      "mode": "b_t2",
+      "model": "person-mimo-v2-6-flash",
+      "expected_b": "958900",
+      "expected_c": "678593",
+      "passed": true,
+      "turn2_both_codes_hit": true,
+      "same_conv_verified": true,
+      "direct_pass": true,
+      "shell_count": 0,
+      "rsids": [
+        "200000000279",
+        "200000000279"
+      ]
+    }
+  ]
+}
